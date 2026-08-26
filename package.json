@@ -75,5 +75,11 @@
       "name": "Lineaje DepFixer",
       "email": "221268890+Lineaje-DepFixer@users.noreply.github.com"
     }
-  ]
+  ],
+  "overrides": {
+    "path-parse": ">=1.0.7"
+  },
+  "resolutions": {
+    "path-parse": ">=1.0.7"
+  }
 }
